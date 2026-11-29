@@ -1,0 +1,124 @@
+row_num,txn_id,date,store,category,product,cashier,payment,qty,unit_price,discount_pct,returned,customer_age,rating,revenue
+1,3019,2024-02-10,Bengaluru,Dairy,Bread Loaf,Deepak Rao,Cash,2,75.0,15,False,46,3.6,127.5
+2,3046,2024-04-04,Bengaluru,Beverages,Cheese Block,Ravi Kumar,UPI,10,75.0,5,True,20,3.3,712.5
+3,3048,08/04/2024,Bengaluru,Beverages,Bread Loaf,Meena T,UPI,4,88.0,15,False,51,4.3,299.2
+4,3090,2024-07-01,Hyderabad,Dairry,Bread Loaf,Anjali Mehta,CASH,3,55.0,0,False,32,4.1,165.0
+5,3005,2024-01-13,Bengaluru,Bakery,Butter,Meena T,Card,10,320.0,15,False,38,,2720.0
+6,3041,2024-03-25,Chennai,Beverages,Butter,Deepak Rao,UPI,2,250.0,5,False,35,3.3,475.0
+7,3063,2024-05-08,Bengaluru,Dairy,Bread Loaf,Suresh Babu,UPI,12,0.5,5,False,63,4.5,855.0
+8,3101,2024-07-23,Chennai,Bakery,Bread Loaf,Anjali Mehta,UPI,8,18.5,0,False,-5,5.0,148.0
+9,3032,2024-03-07, Hyderabad,Beverages,Basmati Rice,Ravi Kumar,Cash,7,18.5,5,False,57,4.6,123.02
+10,3056,2024-04-24,Mumbai,Oils,Bread Loaf,Priya S,Card,6,250.0,10,False,50,4.6,1350.0
+11,3054,2024-04-20,Hyderabad,Oils,Whole Milk,Anjali Mehta,UPI,10,55.0,0,False,31,4.0,550.0
+12,3077,2024-06-05,Mumbai,Beverges,Whole Milk,Deepak Rao,Card,6,18.5,5,True,27,4.2,105.45
+13,3011,2024-01-25,Bengaluru,Bakery,Orange Juice,Meena T,UPI,5,250.0,5,False,29,4.9,1187.5
+14,3092,2024-07-05,Hyderabad,Dairy,Bread Loaf,Deepak Rao,UPI,8,88.0,5,False,49,3.5,668.8
+15,3094,2024-07-09,Chennai,Grains,Basmati Rice,Meena T,Card,2,250.0,10,False,37,3.5,450.0
+16,3012,2024-01-27,Mumbai,Grains,Orange Juice,Meena T,UPI,4,55.0,10,True,50,4.4,198.0
+17,3078,07/06/2024,Chennai,Dairy,Bread Loaf,Anjali Mehta,Card,12,,5,False,41,3.4,1003.2
+18,3057,2024-04-26,Bengaluru,Grains,Orange Juice,,Card,2,,10,False,60,3.6,450.0
+19,3117,2024-08-24,Mumbai,Oils,Wheat Flour,Priya S,Cash,9,320.0,15,True,23,4.3,Rs.2448.0
+20,3001,2024-01-05,  Chennai,Oils,Cheese Block,,Cash,4,75.0,15,False,28,3.9,255.0
+21,3027,2024-02-26,Chennai,Oils,Orange Juice,Anjali Mehta,UPI,6,18.5,10,False,130,3.5,99.9
+22,3045,2024-04-02,Bengaluru,Bakery,Butter,Suresh Babu,card,7,120.0,0,False,25,3.2,840.0
+23,3067,2024-05-16,Mumbai,Beverages,Wheat Flour,Deepak Rao,Card,8,75.0,10,False,31,4.1,540.0
+24,3109,2024-08-08,Bengaluru,Beverages,Cheese Block,Suresh Babu,UPI,2,18.5,10,False,49,4.9,33.3
+25,3025,2024-02-22,Hyderabad,Dairy,Basmati Rice,Priya S,Cash,2,88.0,0,False,49,3.2,176.0
+26,3043,2024-03-29,Bengaluru,Beverages,Sunflower Oil,Meena T,Cash,11,320.0,15,False,51,4.0,2992.0
+27,3119,2024-08-28,Hyderabad,Beverages,Sunflower Oil,Priya S,UPI,10,120.0,15,False,44,4.5,1020.0
+28,3095,2024-07-11,Hyderabad,Grains,Whole Milk,Deepak Rao,UPI,1,75.0,5,True,35,3.5,71.25
+29,3037,2024-03-17,Mumbai,Grains,Orange Juice,Deepak Rao,Cash,8,250.0,0,False,34,4.1,2000.0
+30,3091,2024-07-03,Chennai,Beverages,Bread Loaf,Ravi Kumar,Cash,9,75.0,15,True,49,4.6,573.75
+31,3013,2024-01-29,Hyderabad,OILS,Butter,Ravi Kumar,Card,9,55.0,5,False,54,,470.25
+32,3016,2024-02-04,Bengaluru,Beverages,Butter,Deepak Rao,Cash,-5,88.0,5,True,56,4.3,167.2
+33,3074,2024-05-30,Chennai,Dairy,Butter,Suresh Babu,Cash,12,55.0,15,True,0,4.3,561.0
+34,3023,2024-02-18,Chennai,Grains,Wheat Flour,Suresh Babu,Cash,12,320.0,0,False,40,3.2,3840.0
+35,3118,2024-08-26,Mumbai,Bakery,Basmati Rice,Deepak Rao,Cash,-7,320.0,5,True,55,4.1,3344.0
+36,3006,2024-01-15,Chennai,Beverages,Bread Loaf,Deepak Rao,cash,1,120.0,10,True,54,4.9,108.0
+37,3085,2024-06-21,Chennai,Dairy,Sunflower Oil,Priya S,UPI,11,55.0,5,False,43,4.7,574.75
+38,3031,2024-03-05,Bengaluru,Grains,Wheat Flour,Priya S,Card,8,120.0,15,True,55,4.2,816.0
+39,3079,2024-06-09,Chennai,Bakery,Cheese Block,Anjali Mehta,CARD,14,,5,False,43,4.3,731.5
+40,3066,2024-05-14,Hyderabad,Dairy,Sunflower Oil,Deepak Rao,UPI,2,55.0,10,True,45,4.0,99.0
+41,3010,2024-01-23,Chennai,Oils,Sunflower Oil,Anjali Mehta,UPI,4,75.0,0,False,64,5.0,300.0
+42,3034,2024-03-11,Mumbai,Beverages,Whole Milk,Meena T,Cash,5,18.5,10,False,30,4.8,83.25
+43,3026,2024-02-24,Chennai,Dairy,Sunflower Oil,Deepak Rao,Cash,8,320.0,0,False,59,4.6,2560.0
+44,3071,2024-05-24,Bengaluru,Beverages,Orange Juice,Suresh Babu,Card,4,75.0,0,False,47,3.6,300.0
+45,3029,2024-03-01,Mumbai  ,Grains,Orange Juice,Anjali Mehta,Card,8,320.0,0,False,63,3.6,2560.0
+46,3024,2024-02-20,Mumbai,Beverages,Cheese Block,,UPI,9,,5,True,38,,1026.0
+47,3102,2024-07-25,Mumbai,Dairy,Bread Loaf,Anjali Mehta,card,11,320.0,15,False,-12,4.7,2992.0
+48,3006,15/01/2024,Chennai,Beverages,Bread Loaf,Deepak Rao,Card,1,120.0,10,True,54,4.9,108.0
+49,3065,2024-05-12,Mumbai,Oils,Basmati Rice,,Card,10,88.0,15,False,44,3.9,748.0
+50,3070,2024-05-22,Bengaluru,Oils,Wheat Flour,Meena T,Card,13,2500.0,15,False,60,,Rs.1326.0
+51,3040,2024-03-23,Hyderabad,Dairy,Orange Juice,Ravi Kumar,Cash,6,250.0,5,False,31,4.0,1425.0
+52,3050,12/04/2024,  Chennai,Bakery,Butter,Ravi Kumar,UPI,9,75.0,10,False,24,4.8,607.5
+53,3036,15/03/2024,Mumbai,Oils,Cheese Block,Suresh Babu,Cash,8,75.0,10,False,62,,Rs.540.0
+54,3017,2024-02-06,Bengaluru,Bakery,Whole Milk,Ravi Kumar,UPI,-7,120.0,5,False,20,4.0,1140.0
+55,3068,2024-05-18,Bengaluru,Dairy,Cheese Block,Ravi Kumar,Card,7,55.0,15,True,43,3.9,327.25
+56,3035,2024-03-13,Hyderabad,Beverages,Whole Milk,Meena T,UPI,12,18.5,0,False,60,4.5,222.0
+57,3081,2024-06-13,Hyderabad,Beverages,Orange Juice,Suresh Babu,Card,8,120.0,10,False,48,,864.0
+58,3008,2024-01-19,Chennai,Dairy,Whole Milk,Deepak Rao,Card,5,,15,False,30,,Rs.1360.0
+59,3044,31/03/2024,  Bengaluru,Beverages,Basmati Rice,Priya S,Card,8,120.0,5,True,43,4.8,912.0
+60,3111,2024-08-12,Chennai,Grains,Butter,Ravi Kumar,Cash,13,18.5,0,False,43,4.1,240.5
+61,3069,2024-05-20,Mumbai,Bakery,Butter,Anjali Mehta,UPI,5,45.0,0,False,28,3.4,Rs.225.0
+62,3082,15/06/2024,Bengaluru,Brekfast,Wheat Flour,Ravi Kumar,Cash,1,45.0,5,False,34,4.2,42.75
+63,3028,2024-02-28,Mumbai  ,Bakery,Basmati Rice,Meena T,Card,10,250.0,10,True,57,3.3,2250.0
+64,3020,2024-02-12,Mumbai,Dairy,Sunflower Oil,Meena T,Cash,14,250.0,10,True,23,3.3,3150.0
+65,3099,2024-07-19,Hyderabad,Beverages,Sunflower Oil,Meena T,Cash,1,320.0,15,False,58,4.5,272.0
+66,3108,2024-08-06,Bengaluru,Bakery,Wheat Flour,Deepak Rao,UPI,9,88.0,15,False,50,3.6,673.2
+67,3009,2024-01-21,Bengaluru,Bakery,Whole Milk,Deepak Rao,Cash,2,120.0,5,False,22,4.4,228.0
+68,3014,31/01/2024,Mumbai,Dairy,Basmati Rice,Priya S,UPI,12,75.0,10,False,32,3.5,810.0
+69,3113,2024-08-16,Bengaluru,Beverages,Whole Milk,Meena T,UPI,11,18.5,15,False,24,5.0,172.98
+70,3004,2024-01-11,Chennai,Bakery,Basmati Rice,Ravi Kumar,UPI,3,250.0,0,False,60,4.7,750.0
+71,3018,2024-02-08,Chennai,Oils,Cheese Block,Anjali Mehta,UPI,11,88.0,15,True,41,3.8,822.8
+72,3039,2024-03-21,Bengaluru,Beverages,Cheese Block,Priya S,Cash,2,75.0,0,False,33,3.6,150.0
+73,3073,2024-05-28,Bengaluru,Grains,Cheese Block,Anjali Mehta,Cash,3,18.5,5,True,44,3.1,52.72
+74,3096,2024-07-13,Mumbai,Oils,Basmati Rice,Anjali Mehta,Card,14,88.0,15,True,62,3.8,1047.2
+75,3007,2024-01-17,Hyderabad,Bakery,Basmati Rice,Deepak Rao,Cash,3,250.0,0,False,24,4.5,750.0
+76,3086,2024-06-23,Mumbai,Oils,Basmati Rice,Anjali Mehta,UPI,14,55.0,15,False,31,3.3,654.5
+77,3106,2024-08-02,Bengaluru,Oils,Bread Loaf,Priya S,cash,2,55.0,10,False,52,4.7,99.0
+78,3098,2024-07-17,Mumbai,Dairy,Sunflower Oil,Deepak Rao,CARD,3,320.0,10,False,43,3.8,Rs.864.0
+79,3055,2024-04-22,Hyderabad,Oils,Butter,Deepak Rao,Card,10,88.0,5,False,30,,Rs.836.0
+80,3051,2024-04-14,Mumbai,Bakery,Sunflower Oil,Anjali Mehta,Card,5,75.0,15,False,27,4.6,318.75
+81,3114,2024-08-18,Bengaluru,grain,Cheese Block,Anjali Mehta,UPI,10,55.0,5,False,24,,522.5
+82,3047,2024-04-06, Hyderabad,Beverages,Whole Milk,,card,4,250.0,15,True,37,3.9,850.0
+83,3084,2024-06-19,Mumbai,Dairy,Orange Juice,Priya S,CASH,3,75.0,15,False,58,3.3,Rs.191.25
+84,3062,2024-05-06,Mumbai,Grains,Sunflower Oil,Suresh Babu,cash,-3,320.0,10,False,58,4.4,2016.0
+85,3120,2024-08-30,Mumbai,Bakery,Whole Milk,Anjali Mehta,Cash,8,320.0,5,False,33,3.1,Rs.2432.0
+86,3080,2024-06-11,Bengaluru,Grains,Bread Loaf,Anjali Mehta,Cash,12,18.5,15,False,44,4.5,188.7
+87,3097,2024-07-15,Hyderabad,Dairy,Orange Juice,Ravi Kumar,Card,8,250.0,5,False,54,4.5,1900.0
+88,3042,2024-03-27,Chennai,Bakery,Butter,Priya S,Card,10,75.0,0,False,28,4.7,750.0
+89,3059,2024-04-30,Bengaluru  ,Beverages,Butter,Meena T,Card,9,45.0,0,False,64,3.7,405.0
+90,3049,2024-04-10,Mumbai,Grains,Basmati Rice,Suresh Babu,upi,2,88.0,0,False,29,4.3,176.0
+91,3089,29/06/2024,Mumbai,Grains,Butter,Priya S,UPI,7,99999.0,10,False,24,4.2,Rs.2016.0
+92,3105,2024-07-31,Bengaluru,Grains,Wheat Flour,Deepak Rao,Cash,10,250.0,5,True,40,3.6,2375.0
+93,3058,2024-04-28,Chennai,Grains,Bread Loaf,Suresh Babu,UPI,14,55.0,5,False,43,4.8,731.5
+94,3076,03/06/2024,Chennai,Bakery,Bread Loaf,Ravi Kumar,Card,2,120.0,5,False,33,3.2,228.0
+95,3033,2024-03-09,Mumbai,Beverages,Sunflower Oil,Meena T,upi,6,75.0,15,False,46,4.8,382.5
+96,3116,2024-08-22,Hyderabad,Grians,Sunflower Oil,Deepak Rao,Cash,2,18.5,15,True,200,4.2,31.45
+97,3060,2024-05-02,Chennai,Bakery,Whole Milk,Suresh Babu,UPI,10,75.0,10,True,51,3.6,675.0
+98,3064,2024-05-10,Chennai,Beverages,Cheese Block,Anjali Mehta,CASH,7,18.5,15,True,47,4.7,110.08
+99,3115,2024-08-20,Mumbai,Dairy,Bread Loaf,Meena T,Cash,7,,0,True,47,3.2,315.0
+100,3038,2024-03-19,Hyderabad,Oils,Sunflower Oil,Suresh Babu,Cash,4,18500.0,5,False,31,3.7,70.3
+101,3030,2024-03-03,  Bengaluru,DAIRY,Wheat Flour,Ravi Kumar,Cash,9,55.0,15,False,34,4.9,420.75
+102,3110,2024-08-10,Chennai,Grains,Sunflower Oil,Deepak Rao,CARD,12,320.0,5,False,48,4.3,3648.0
+103,3002,2024-01-07,Mumbai,Oils,Butter,Ravi Kumar,UPI,5,120.0,5,False,57,4.2,Rs.570.0
+104,3053,2024-04-18,Hyderabad,Beverages,Wheat Flour,Ravi Kumar,Cash,13,88.0,10,True,47,4.1,1029.6
+105,3022,2024-02-16,Mumbai,Dairy,Bread Loaf,Meena T,upi,10,320.0,5,False,48,3.5,3040.0
+106,3003,2024-01-09,Bengaluru,Grains,Wheat Flour,Meena T,Card,13,250.0,5,False,51,,3087.5
+107,3024,2024-02-20,Mumbai,Beverages,Cheese Block,Meena T,UPI,9,120.0,5,True,38,3.5,1026.0
+108,3104,29/07/2024,Mumbai,Beverages,Sunflower Oil,,UPI,11,88.0,10,True,999,3.8,Rs.871.2
+109,3100,2024-07-21,Chennai,Beverages,Cheese Block,Priya S,Cash,10,120.0,15,True,55,4.8,1020.0
+110,3088,2024-06-27,Mumbai,Grains,Wheat Flour,Deepak Rao,UPI,7,18.5,5,True,61,4.6,123.02
+111,3112,14/08/2024,Bengaluru,Oils,Basmati Rice,Ravi Kumar,Cash,2,45.0,0,False,58,4.0,90.0
+112,3075,2024-06-01,Bengaluru,Bakery,Cheese Block,Meena T,Cash,8,18.5,5,False,150,4.1,140.6
+113,3087,2024-06-25,Bengaluru,Dairy,Whole Milk,Ravi Kumar,Cash,3,0.01,0,False,43,3.5,225.0
+114,3083,2024-06-17,Bengaluru  ,bakery,Orange Juice,,Card,6,120.0,5,False,45,4.8,Rs.684.0
+115,3048,2024-04-08,Bengaluru,Beverages,Bread Loaf,Meena T,UPI,4,88.0,15,False,51,4.3,299.2
+116,3021,2024-02-14,Hyderabad,Bakery,Basmati Rice,Deepak Rao,Cash,5,18.5,0,False,63,4.5,92.5
+117,3061,2024-05-04,Bengaluru,Grains,Sunflower Oil,Ravi Kumar,Cash,3,320.0,5,True,50,4.7,912.0
+118,3072,2024-05-26,Mumbai,Dairy,Wheat Flour,Anjali Mehta,UPI,2,320.0,10,True,43,5.0,576.0
+119,3107,2024-08-04,Bengaluru,Oils,Wheat Flour,Anjali Mehta,Card,12,88.0,5,False,25,5.0,1003.2
+120,3015,2024-02-02,Mumbai,Dairy,Whole Milk,,Cash,9,45.0,5,False,34,3.8,384.75
+121,3093,2024-07-07,Bengaluru,Beverages,Butter,Meena T,Card,12,250.0,5,False,48,4.9,Rs.2850.0
+122,3052,2024-04-16,Mumbai,Bakery,Wheat Flour,Suresh Babu,Cash,12,120.0,10,False,52,4.4,1296.0
+123,3103,2024-07-27,Hyderabad,dairy,Sunflower Oil,Priya S,UPI,-1,250.0,15,False,28,4.7,2125.0
